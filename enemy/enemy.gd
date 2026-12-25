@@ -6,7 +6,7 @@ enum State {
 	DEAD,
 }
 
-const WALK_SPEED = 22.0
+const WALK_SPEED = 100.0
 
 var _state := State.WALKING
 
