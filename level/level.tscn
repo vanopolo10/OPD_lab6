@@ -1252,6 +1252,15 @@ position = Vector2(30, 0)
 [node name="Coin3" parent="Coins/CoinsHorizontal4" unique_id=47175966 instance=ExtResource("4")]
 position = Vector2(60, 0)
 
+[node name="Coin4" parent="Coins/CoinsHorizontal4" unique_id=100997853 instance=ExtResource("4")]
+position = Vector2(-710, -497)
+
+[node name="Coin5" parent="Coins/CoinsHorizontal4" unique_id=1780930757 instance=ExtResource("4")]
+position = Vector2(-742, -499)
+
+[node name="Coin6" parent="Coins/CoinsHorizontal4" unique_id=894168588 instance=ExtResource("4")]
+position = Vector2(-676, -497)
+
 [node name="CoinsHorizontal5" type="Node2D" parent="Coins" unique_id=843345756]
 position = Vector2(451, 182)
 
@@ -1307,17 +1316,8 @@ position = Vector2(30, -10)
 [node name="Coin3" parent="Coins/CoinsArc3" unique_id=546810613 instance=ExtResource("4")]
 position = Vector2(60, 0)
 
-[node name="CoinsHorizontal4" type="Node2D" parent="Coins" unique_id=28223869]
+[node name="CoinsHorizontal6" type="Node2D" parent="Coins" unique_id=28223869]
 position = Vector2(700, 610)
-
-[node name="Coin" parent="Coins/CoinsHorizontal4" unique_id=143622931 instance=ExtResource("4")]
-position = Vector2(-710, -497)
-
-[node name="Coin2" parent="Coins/CoinsHorizontal4" unique_id=1780930757 instance=ExtResource("4")]
-position = Vector2(-742, -499)
-
-[node name="Coin3" parent="Coins/CoinsHorizontal4" unique_id=894168588 instance=ExtResource("4")]
-position = Vector2(-676, -497)
 
 [node name="Platforms" type="Node" parent="." unique_id=561757885]
 
@@ -1441,6 +1441,24 @@ texture = ExtResource("15")
 z_index = 1
 material = ExtResource("18")
 position = Vector2(129, 588)
+texture = ExtResource("15")
+
+[node name="T11" type="Sprite2D" parent="Trees" unique_id=1744554938]
+z_index = 1
+material = ExtResource("18")
+position = Vector2(338, 586)
+texture = ExtResource("15")
+
+[node name="T12" type="Sprite2D" parent="Trees" unique_id=1258721788]
+z_index = 1
+material = ExtResource("18")
+position = Vector2(301, 394)
+texture = ExtResource("15")
+
+[node name="T13" type="Sprite2D" parent="Trees" unique_id=1892220193]
+z_index = 1
+material = ExtResource("18")
+position = Vector2(543, 330)
 texture = ExtResource("15")
 
 [node name="Bushes" type="Node" parent="." unique_id=195666089]
